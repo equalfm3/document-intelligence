@@ -250,6 +250,8 @@ document-intelligence/
 │       ├── classifier.py          # Multi-modal document type classifier
 │       ├── features.py            # Visual and textual feature extraction
 │       └── ocr_postprocess.py     # OCR error correction and normalization
+├── notebooks/
+│   └── walkthrough.ipynb          # End-to-end pipeline demonstration
 ├── requirements.txt
 ├── .gitignore
 └── README.md
